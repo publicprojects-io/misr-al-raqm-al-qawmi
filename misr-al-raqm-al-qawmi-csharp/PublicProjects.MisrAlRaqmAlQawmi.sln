@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.MisrAlRaqmAlQawmi", "src\PublicProjects.MisrAlRaqmAlQawmi\PublicProjects.MisrAlRaqmAlQawmi.csproj", "{1A603762-BD88-5EEC-8956-5DAD4A37EF59}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.MisrAlRaqmAlQawmi.Tests", "tests\PublicProjects.MisrAlRaqmAlQawmi.Tests\PublicProjects.MisrAlRaqmAlQawmi.Tests.csproj", "{0B50FCC7-9BDE-5ACF-954B-7DBD8B0115BC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A603762-BD88-5EEC-8956-5DAD4A37EF59}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A603762-BD88-5EEC-8956-5DAD4A37EF59}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A603762-BD88-5EEC-8956-5DAD4A37EF59}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A603762-BD88-5EEC-8956-5DAD4A37EF59}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B50FCC7-9BDE-5ACF-954B-7DBD8B0115BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B50FCC7-9BDE-5ACF-954B-7DBD8B0115BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B50FCC7-9BDE-5ACF-954B-7DBD8B0115BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B50FCC7-9BDE-5ACF-954B-7DBD8B0115BC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {336FA685-AB94-5846-85A3-79F9AE2F3488}
+	EndGlobalSection
+EndGlobal
