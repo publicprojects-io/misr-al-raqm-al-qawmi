@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Number (Egypt)"
 identifier: misr-al-raqm-al-qawmi
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -190,5 +190,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `misr-al-raqm-al-qawmi` of `generator/defs/misr-al-raqm-al-qawmi/defs/rust.rs` in the Rust
+The reference implementation is section `misr-al-raqm-al-qawmi` of `misr-al-raqm-al-qawmi/defs/rust.rs` in the Rust
 generator, emitted as the crate [`misr-al-raqm-al-qawmi`](https://github.com/publicprojects-io/misr-al-raqm-al-qawmi/tree/main/implementations/rust).

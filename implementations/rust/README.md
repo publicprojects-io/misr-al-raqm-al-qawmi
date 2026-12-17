@@ -31,7 +31,7 @@ whether it was issued, and to whom.
 
 ```toml
 [dependencies]
-misr-al-raqm-al-qawmi = "0.1.0"
+misr-al-raqm-al-qawmi = "0.1.1"
 ```
 
 The minimum supported Rust version is 1.100.

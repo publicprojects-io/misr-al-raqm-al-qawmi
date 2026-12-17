@@ -15,7 +15,7 @@
     <RootNamespace>PublicProjects</RootNamespace>
 
     <PackageId>PublicProjects.MisrAlRaqmAlQawmi</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Authors>Joel Parker Henderson</Authors>
     <Description>Validate the National Number of Egypt: format, embedded date and check digit where published.</Description>
     <PackageTags>national-identifier;identity;validation;checksum;eg</PackageTags>

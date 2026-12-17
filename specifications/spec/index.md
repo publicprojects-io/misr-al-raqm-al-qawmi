@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Number (Egypt)"
 identifier: misr-al-raqm-al-qawmi
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Number — الرقم القومي (Al-Raqm Al-Qawmi) |
 | Country | Egypt (مصر (Miṣr)), ISO 3166 code `EG` |
 | Slug | `misr-al-raqm-al-qawmi` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`misr-al-raqm-al-qawmi`](https://github.com/publicprojects-io/misr-al-raqm-al-qawmi/tree/main/implementations/rust) (Rust) |
 
