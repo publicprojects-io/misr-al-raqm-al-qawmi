@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/misr-al-raqm-al-qawmi-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/misr-al-raqm-al-qawmi-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/misr-al-raqm-al-qawmi-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Egyptian National Identity Card](https://en.wikipedia.org/wiki/Egyptian_National_Identity_Card)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`misr-al-raqm-al-qawmi-c`](misr-al-raqm-al-qawmi-c/) | [README](misr-al-raqm-al-qawmi-c/README.md) | [spec](misr-al-raqm-al-qawmi-c/spec/index.md) |
-| C++ | [`misr-al-raqm-al-qawmi-cpp`](misr-al-raqm-al-qawmi-cpp/) | [README](misr-al-raqm-al-qawmi-cpp/README.md) | [spec](misr-al-raqm-al-qawmi-cpp/spec/index.md) |
-| C# | [`misr-al-raqm-al-qawmi-csharp`](misr-al-raqm-al-qawmi-csharp/) | [README](misr-al-raqm-al-qawmi-csharp/README.md) | [spec](misr-al-raqm-al-qawmi-csharp/spec/index.md) |
-| Elixir | [`misr-al-raqm-al-qawmi-elixir`](misr-al-raqm-al-qawmi-elixir/) | [README](misr-al-raqm-al-qawmi-elixir/README.md) | [spec](misr-al-raqm-al-qawmi-elixir/spec/index.md) |
-| Go | [`misr-al-raqm-al-qawmi-go`](misr-al-raqm-al-qawmi-go/) | [README](misr-al-raqm-al-qawmi-go/README.md) | [spec](misr-al-raqm-al-qawmi-go/spec/index.md) |
-| Java | [`misr-al-raqm-al-qawmi-java`](misr-al-raqm-al-qawmi-java/) | [README](misr-al-raqm-al-qawmi-java/README.md) | [spec](misr-al-raqm-al-qawmi-java/spec/index.md) |
-| JavaScript | [`misr-al-raqm-al-qawmi-javascript`](misr-al-raqm-al-qawmi-javascript/) | [README](misr-al-raqm-al-qawmi-javascript/README.md) | [spec](misr-al-raqm-al-qawmi-javascript/spec/index.md) |
-| Kotlin | [`misr-al-raqm-al-qawmi-kotlin`](misr-al-raqm-al-qawmi-kotlin/) | [README](misr-al-raqm-al-qawmi-kotlin/README.md) | [spec](misr-al-raqm-al-qawmi-kotlin/spec/index.md) |
-| PHP | [`misr-al-raqm-al-qawmi-php`](misr-al-raqm-al-qawmi-php/) | [README](misr-al-raqm-al-qawmi-php/README.md) | [spec](misr-al-raqm-al-qawmi-php/spec/index.md) |
-| Python | [`misr-al-raqm-al-qawmi-python`](misr-al-raqm-al-qawmi-python/) | [README](misr-al-raqm-al-qawmi-python/README.md) | [spec](misr-al-raqm-al-qawmi-python/spec/index.md) |
-| Ruby | [`misr-al-raqm-al-qawmi-ruby`](misr-al-raqm-al-qawmi-ruby/) | [README](misr-al-raqm-al-qawmi-ruby/README.md) | [spec](misr-al-raqm-al-qawmi-ruby/spec/index.md) |
-| Rust | [`misr-al-raqm-al-qawmi-rust`](misr-al-raqm-al-qawmi-rust/) | [README](misr-al-raqm-al-qawmi-rust/README.md) | [spec](misr-al-raqm-al-qawmi-rust/spec/index.md) |
-| Swift | [`misr-al-raqm-al-qawmi-swift`](misr-al-raqm-al-qawmi-swift/) | [README](misr-al-raqm-al-qawmi-swift/README.md) | [spec](misr-al-raqm-al-qawmi-swift/spec/index.md) |
-| TypeScript | [`misr-al-raqm-al-qawmi-typescript`](misr-al-raqm-al-qawmi-typescript/) | [README](misr-al-raqm-al-qawmi-typescript/README.md) | [spec](misr-al-raqm-al-qawmi-typescript/spec/index.md) |
-| Zig | [`misr-al-raqm-al-qawmi-zig`](misr-al-raqm-al-qawmi-zig/) | [README](misr-al-raqm-al-qawmi-zig/README.md) | [spec](misr-al-raqm-al-qawmi-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/misr-al-raqm-al-qawmi`](https://github.com/publicprojects-io/misr-al-raqm-al-qawmi),
+administered by the `publicprojects-io/misr-al-raqm-al-qawmi-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

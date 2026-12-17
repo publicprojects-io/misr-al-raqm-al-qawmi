@@ -1,0 +1,57 @@
+{
+  "identifier": "misr-al-raqm-al-qawmi",
+  "crate": "misr-al-raqm-al-qawmi",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "29001011234567",
+      "expected": "Ok",
+      "compact": "29001011234567"
+    },
+    {
+      "id": "TV-2",
+      "input": "19001011234567",
+      "expected": "Structure",
+      "compact": "19001011234567"
+    },
+    {
+      "id": "TV-3",
+      "input": "29002301234567",
+      "expected": "Date",
+      "compact": "29002301234567"
+    },
+    {
+      "id": "TV-4",
+      "input": "29001019934567",
+      "expected": "Structure",
+      "compact": "29001019934567"
+    },
+    {
+      "id": "TV-5",
+      "input": "2900101123456",
+      "expected": "Length",
+      "compact": "2900101123456"
+    },
+    {
+      "id": "TV-6",
+      "input": "§9001011234567",
+      "expected": "Characters",
+      "compact": "§9001011234567"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "29001011234567",
+      "compact": "29001011234567"
+    }
+  ]
+}
